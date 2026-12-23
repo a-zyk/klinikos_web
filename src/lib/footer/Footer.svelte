@@ -42,6 +42,7 @@
     </div>
     <div class="mt-5 flex flex-col gap-2 items-center text-xs font-light">
       <div><a href="/privatumo-politika">Privatumo politika</a></div>
+      <div><a href="/gincu-sprendimas">Ginčų sprendimas</a></div>
       <div>Visos teisės saugomos 2023</div>
       <div>Baltijos veterinarijos klinika</div>
     </div>
